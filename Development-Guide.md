@@ -15,7 +15,7 @@ At the moment we are releasing the app in two app stores:
 * f-droid (work in progress)
 
 We do differentiate between three different kinds of releases:
-* _stable releases_
+* _stable_ releases
 * _stable beta_ releases done via the Beta program of the Google Play store
 * _development beta_ releases done as a standalone app that can be installed in parallel to the stable app
 
