@@ -24,13 +24,13 @@ We do differentiate between three different kinds of releases:
 _Stable_ releases are based on the git [master](https://github.com/nextcloud/android).
 
 1. Bump the version name and version code in the [AndroidManifest.xml](https://github.com/nextcloud/android/blob/master/AndroidManifest.xml), see below the version name and code concept.
-2. Create a [release/tag](https://github.com/nextcloud/android/releases) in git. Tag name following the naming schema: ```stable-Mayor.Minor.Hotfix``` (e.g. 1.2.0) naming the version number following the [semantic versioning schema](http://semver.org/)
+2. Create a [release/tag](https://github.com/nextcloud/android/releases) in git. Tag name following the naming schema: ```stable-Mayor.Minor.Hotfix``` (e.g. stable-1.2.0) naming the version number following the [semantic versioning schema](http://semver.org/)
 
 ###Stable Beta Release
 _Stable Beta_ releases are based on the git [master](https://github.com/nextcloud/android) and are done between stable releases.
 
 1. Bump the version name and version code in the [AndroidManifest.xml](https://github.com/nextcloud/android/blob/master/AndroidManifest.xml), see below the version name and code concept.
-2. Create a [release/tag](https://github.com/nextcloud/android/releases) in git. Tag name following the naming schema: ```Mayor.Minor.Hotfix-betaIncrement``` (e.g. 1.2.0-beta12) naming the version number following the [semantic versioning schema](http://semver.org/)
+2. Create a [release/tag](https://github.com/nextcloud/android/releases) in git. Tag name following the naming schema: ```beta-Mayor.Minor.Hotfix-betaIncrement``` (e.g. beta-1.2.0-12) naming the version number following the [semantic versioning schema](http://semver.org/)
 
 ###Beta Release
 _Beta_ releases are based on the git [beta](https://github.com/nextcloud/android/tree/beta) and are done independently from stable releases and integrate open PRs that might not be production ready or heavily tested but being put out there for people willing to test new features and provide valuable feedback on new features to be incorporated before a feature gets released in the stable app.
